@@ -1,0 +1,4 @@
+java -DFCGI_PORT=35488 -cp "fastcgi-lib.jar:." Server &
+
+ssh -L 35487:localhost:35487 s505487@helios.cs.ifmo.ru -p 2222
+httpd -f ~/httpd-root/httpd-conf-template.conf -k start
