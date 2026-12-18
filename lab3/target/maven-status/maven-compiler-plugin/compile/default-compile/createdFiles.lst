@@ -1,0 +1,4 @@
+servlet\AreaCheckServlet.class
+model\PointResult.class
+model\AreaChecker.class
+servlet\ControllerServlet.class
